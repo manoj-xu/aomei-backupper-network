@@ -62,3 +62,4 @@ Set a retention rule on day one and test a bare metal restore on a spare machine
 Aomei Backupper Network is a product of AOMEI Technology. Windows is a trademark of Microsoft Corporation. Behaviour, client support, and feature availability can differ between product editions and releases.
 
 <!-- m:559df85673 -->
+
